@@ -1,0 +1,263 @@
+:root {
+  --bg: #020408;
+  --card: #0a0e17;
+  --accent: #00f2ff;
+  --accent-dim: rgba(0, 242, 255, 0.2);
+  --gold: #ffcc00;
+  --red: #ff3e3e;
+  --text: #a1b1c5;
+ --font-mono: 'Fira Code', monospace;
+}
+/* Вспомнить border-box */ * { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+  /* Разобрать */background-image: linear-gradient(var(--accent-dim) 1px, transparent 1px), linear-gradient(90deg, var(--accent-dim) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.stat-bar {
+  width: 100%;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Fira Code', monospace;
+  font-size: 12px;
+  border-bottom: 1px solid var(--accent);
+  position: fixed;
+  top: 0;
+  /* Вспомнить */z-index: 1000;
+  background: var(--bg);
+}
+
+.hero__section {
+  display: flex;
+  justify-content: center;
+  flex-flow: column nowrap;
+  padding: 100px 5% 50px;
+}
+
+.glass {
+  background: rgba(10, 14, 23, 0.8);
+  /* Вспомнить */backdrop-filter: blur(10px);
+  border: 1px solid var(--accent-dim);
+}
+
+.terminal__box {
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  font-family: 'Fira Code', monospace;
+  margin-bottom: 40px;
+}
+.terminal__box::before {
+  content: 'SYSTEM LOG';
+  position: absolute;
+  top: 0px;
+  right: 20px;
+  /* font-family: 'Fira Code', monospace; */
+  font-size: 10px;
+  color: var(--accent);
+}
+
+.terminal__heading {
+  width: 0px;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid var(--accent);
+  animation: typing 4s steps(74, end) forwards, blink .75s step-end infinite;
+  font-size: 24px;
+  color: white;
+}
+
+@keyframes typing {
+  from { width: 0px }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: var(--accent) }
+}
+
+/* РАЗОБРАТЬ КОД СНИЗУ! */
+
+
+.terminal__line {
+  margin: 3px 0;
+  color: var(--accent);
+  font-family: monospace;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Настрой высоту контейнера и скролл */
+#log-container {
+  max-height: 143.4px;
+  font-size: 16px;
+  overflow-y: auto;
+  padding-top: 15px;
+  overflow: hidden;
+}
+
+
+
+
+.terminal__text {
+  font-size: 14px;
+  margin: 20px 0px 0px;
+  color: var(--accent)
+}
+
+.terminal__data {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  padding: 20px 5%;
+  gap: 20px;
+}
+
+.data-block {
+  padding: 25px;
+  border-radius: 4px;
+  transition: 0.3s;
+  /* Вспомнить */position: relative;
+}
+.data-block:hover {
+  border-color: var(--gold);
+  background: rgba(255, 204, 0, 0.05);
+}
+
+.data-block h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+.data-block p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  color: #fff;
+  display: block;
+  margin-top: 10px;
+}
+
+.analysis-section {
+  padding: 50px 5%;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 1000px) {
+  .analysis-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+.main-chart {
+  height: 400px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.bar {
+  width: 12%;
+  background: linear-gradient(to top, var(--accent), transparent);
+  position: relative;
+  border-top: 2px solid var(--accent);
+}
+
+.bar::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: -30px;
+  left: 50%; /* Запомнить связку - left: 50% + translateX(-50%) = центрирование*/
+  transform: translateX(-50%);
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.side-panel {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 20px;
+}
+
+.metric-box {
+  padding: 20px;
+  border: 1px dashed var(--text-dim);
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #1a1a1a;
+  margin-top: 10px;
+  position: relative;
+}
+
+.progress-fill {
+  height: 100%;
+  box-shadow: 0 0 10px var(--gold);
+  background-color: var(--gold);
+}
+
+.content-rich {
+  padding: 80px 10%;
+  background: #05070a;
+  border-top: 1px solid var(--accent-dim);
+}
+
+.content-rich h1 {
+  color: white;
+  margin-bottom: 40px;
+  font-weight: 900;
+  font-size: 40px;
+}
+.text-block {
+/* Разобрать */  column-count: 2;
+/* Разобрать */  column-gap: 50px;
+  text-align: justify;
+}
+
+@media (max-width: 1000px) {
+  .text-block {
+    column-count: 1;
+  }
+}
+
+footer {
+  border-top: 1px solid var(--accent);
+  font-family: 'Fira Code', monospace;
+  padding: 40px;
+  text-align: center;
+  font-size: 10px;
+}
+
+.footer-heading {
+  margin: 0px;
+}
+
+.footer-text {
+  margin: 10px 0px 0px;
+  color: var(--accent-dim);
+}

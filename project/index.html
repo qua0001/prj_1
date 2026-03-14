@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моделирование Культурных Потоков</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="stat-bar">
+    <div class="stat">SYSTEM: ONLINE</div>
+    <div class="stat">PROJECT: HISTORICAL_VECT_MODEL_2026</div>
+    <div class="stat">USER: RU_ISLAM_VIS</div>
+    <div class="stat" id="clock">21.04.00</div>
+  </div>
+
+  <section class="hero__section">
+    <div class="terminal__box glass">
+      <div class="terminal__heading">> ИНИЦИАЛИЗАЦИЯ КУЛЬТУРНОЙ МАТРИЦЫ...</div>
+        <div class="terminal__content" id="log-container">
+    </div>
+    </div>
+
+    <div class="terminal__data">
+      <div class="data-block glass">
+        <h3>Радио-Резонанс</h3>
+        <p>Мощность аудио-внушения в 1930-е.</p>
+        <span class="value">0.88 RF</span>
+      </div>
+      <div class="data-block glass">
+        <h3>ТВ-Замещение</h3>
+        <p>Индекс визуальной подмены реальности.</p>
+        <span class="value">94.2 IX</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Виральность</h3>
+        <p>Коэффициент самораспространения идей.</p>
+        <span class="value">R0 = 4.5</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Шум среды</h3>
+        <p>Уровень сопротивления старой культуры.</p>
+        <span class="value">12.0 db</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Кино-Мифы</h3>
+        <p>Плотность создания новых героев.</p>
+        <span class="value">156 Units</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Соц-Эхо</h3>
+        <p>Глубина информационных пузырей.</p>
+        <span class="value">High Const</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Эмп. Индекс</h3>
+        <p>Уровень сопереживания аудитории.</p>
+        <span class="value">78% AVG</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Сдвиг Вектора</h3>
+        <p>Отклонение курса истории за счет медиа.</p>
+        <span class="value">Δ = 14.5°</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Когнитивный Стек</h3>
+        <p>Набор техник влияния на мозг.</p>
+        <span class="value">32 Patterns</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Глобал-Скор</h3>
+        <p>Уровень культурной унификации мира.</p>
+        <span class="value">0.76 GL</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Анти-Культура</h3>
+        <p>Сила контркультурных движений.</p>
+        <span class="value">22.4 %</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Медиа-Блокада</h3>
+        <p>Эффективность цензурных систем.</p>
+        <span class="value">Low Eff</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Нейро-Генерация</h3>
+        <p>Доля ИИ в создании смыслов.</p>
+        <span class="value">41.0 %</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Архивный след</h3>
+        <p>Влияние прошлого на будущее.</p>
+        <span class="value">Active</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Психо-Профиль</h3>
+        <p>Средний тип сознания масс.</p>
+        <span class="value">Fragmented</span>
+      </div>
+      <div class="data-block glass">
+        <h3>Финал-Прогноз</h3>
+        <p>Стабильность текущей модели.</p>
+        <span class="value">Critical</span>
+      </div>
+    </div>
+  </section>
+  <section class="analysis-section">
+    <div class="main-chart glass">
+      <div class="bar" style="height: 30%;" data-label="1920: Пресса"></div>
+      <div class="bar" style="height: 60%;" data-label="1940: Радио"></div>
+      <div class="bar" style="height: 85%;" data-label="1970: ТВ"></div>
+      <div class="bar" style="height: 70%;" data-label="1990: Рок"></div>
+      <div class="bar" style="height: 95%;" data-label="2010: Соцсети"></div>
+      <div class="bar" style="height: 100%; border-color: var(--gold);" data-label="2026: ИИ"></div>
+    </div>
+      <div class="side-panel">
+      <div class="metric-box glass">
+        ЭФФЕКТИВНОСТЬ ПРОПАГАНДЫ
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 82%"></div>
+        </div>
+      </div>
+      <div class="metric-box glass">
+        СКОРОСТЬ РАСПАДА СМЫСЛОВ
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 45%"></div>
+        </div>
+      </div>
+      <div class="metric-box glass">
+        КУЛЬТУРНЫЙ СУВЕРЕНИТЕТ
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 15%; background: var(--red);"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-rich">
+    <h1>Глубинный анализ модели</h1>
+    <div class="text-block">
+      <p><strong>Введение в методологию:</strong> Представленная модель рассматривает историю не как последовательность действий великих личностей, а как результат изменения информационного поля. Массовая культура в данном контексте выступает как программное обеспечение, которое «инсталлируется» в сознание миллионов людей одновременно, меняя их базовые настройки восприятия добра, зла, успеха и справедливости.</p>
+      <p><strong>Математический аппарат:</strong> Мы используем дифференциальные уравнения для описания распространения культурных кодов. Индекс виральности (R0) показывает, сколько новых адептов создает один носитель идеи. В эпоху соцсетей этот показатель вырос в десятки раз по сравнению с эпохой печатных изданий, что приводит к «информационным взрывам» и мгновенным социальным изменениям.</p>
+      <p><strong>Ключевые выводы:</strong> Исследование показывает, что с 1950-х годов визуальный контент полностью доминирует над текстовым. Это привело к переходу от логического типа мышления масс к клиповому (эмоционально-образному). В нашей модели это отображается как снижение порога критического восприятия, что делает современное общество крайне уязвимым для алгоритмических манипуляций.</p>
+      <p><strong>Будущее модели:</strong> С внедрением нейросетей культура перестает быть человеческой. Мы входим в фазу «автономного моделирования», где ИИ создает контент, анализирует реакцию и мгновенно корректирует сообщение. Это создает петлю обратной связи, которая может полностью детерминировать ход будущих исторических событий, исключая случайность и волю индивида.</p>
+    </div>
+  </section> 
+  <footer>
+    <p class="footer-heading">HIST-OS SYSTEM | DEVELOPED BY ISLAM RUKMANOV | CHGU IT-LAB 2026</p>
+    <p class="footer-text">ENCRYPTION: AES-256 | STATUS: STABLE</p>
+  </footer>
+</body>
+</html>
