@@ -8,14 +8,14 @@
   --text: #a1b1c5;
  --font-mono: 'Fira Code', monospace;
 }
-/* Вспомнить border-box */ * { margin: 0; padding: 0; box-sizing: border-box; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
   background: var(--bg);
   color: var(--text);
   font-family: 'Montserrat', sans-serif;
   overflow-x: hidden;
-  /* Разобрать */background-image: linear-gradient(var(--accent-dim) 1px, transparent 1px), linear-gradient(90deg, var(--accent-dim) 1px, transparent 1px);
+  background-image: linear-gradient(var(--accent-dim) 1px, transparent 1px), linear-gradient(90deg, var(--accent-dim) 1px, transparent 1px);
   background-size: 50px 50px;
 }
 
@@ -29,7 +29,7 @@ body {
   border-bottom: 1px solid var(--accent);
   position: fixed;
   top: 0;
-  /* Вспомнить */z-index: 1000;
+  z-index: 1000;
   background: var(--bg);
 }
 
@@ -42,7 +42,7 @@ body {
 
 .glass {
   background: rgba(10, 14, 23, 0.8);
-  /* Вспомнить */backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   border: 1px solid var(--accent-dim);
 }
 
@@ -60,7 +60,6 @@ body {
   position: absolute;
   top: 0px;
   right: 20px;
-  /* font-family: 'Fira Code', monospace; */
   font-size: 10px;
   color: var(--accent);
 }
@@ -85,9 +84,6 @@ body {
   50% { border-color: var(--accent) }
 }
 
-/* РАЗОБРАТЬ КОД СНИЗУ! */
-
-
 .terminal__line {
   margin: 3px 0;
   color: var(--accent);
@@ -100,7 +96,6 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* Настрой высоту контейнера и скролл */
 #log-container {
   max-height: 143.4px;
   font-size: 16px;
@@ -108,9 +103,6 @@ body {
   padding-top: 15px;
   overflow: hidden;
 }
-
-
-
 
 .terminal__text {
   font-size: 14px;
@@ -129,7 +121,7 @@ body {
   padding: 25px;
   border-radius: 4px;
   transition: 0.3s;
-  /* Вспомнить */position: relative;
+  position: relative;
 }
 .data-block:hover {
   border-color: var(--gold);
@@ -190,7 +182,7 @@ body {
   content: attr(data-label);
   position: absolute;
   bottom: -30px;
-  left: 50%; /* Запомнить связку - left: 50% + translateX(-50%) = центрирование*/
+  left: 50%;
   transform: translateX(-50%);
   font-size: 10px;
   white-space: nowrap;
@@ -234,8 +226,8 @@ body {
   font-size: 40px;
 }
 .text-block {
-/* Разобрать */  column-count: 2;
-/* Разобрать */  column-gap: 50px;
+column-count: 2;
+column-gap: 50px;
   text-align: justify;
 }
 
